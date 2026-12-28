@@ -8170,3 +8170,18 @@
 {"city": "Sao Paulo", "temperature_c": 22.6, "wind_speed_kmh": 9.0, "temp_category": "Normal"}
 {"city": "Riyadh", "temperature_c": 12.6, "wind_speed_kmh": 8.2, "temp_category": "Normal"}
 {"city": "Reykjavik", "temperature_c": 3.9, "wind_speed_kmh": 52.2, "temp_category": "Cold"}
+{"city": "Berlin", "temperature_c": 8.6, "wind_speed_kmh": 17.1, "temp_category": "Cold"}
+{"city": "Delhi", "temperature_c": 14.7, "wind_speed_kmh": 7.0, "temp_category": "Normal"}
+{"city": "Mumbai", "temperature_c": 23.1, "wind_speed_kmh": 11.5, "temp_category": "Normal"}
+{"city": "Tokyo", "temperature_c": 3.0, "wind_speed_kmh": 4.1, "temp_category": "Cold"}
+{"city": "Paris", "temperature_c": 11.8, "wind_speed_kmh": 10.5, "temp_category": "Normal"}
+{"city": "Sydney", "temperature_c": 20.5, "wind_speed_kmh": 3.9, "temp_category": "Normal"}
+{"city": "Dubai", "temperature_c": 20.8, "wind_speed_kmh": 6.4, "temp_category": "Normal"}
+{"city": "Cairo", "temperature_c": 17.1, "wind_speed_kmh": 6.6, "temp_category": "Normal"}
+{"city": "Moscow", "temperature_c": -1.9, "wind_speed_kmh": 6.2, "temp_category": "Cold"}
+{"city": "Singapore", "temperature_c": 24.0, "wind_speed_kmh": 7.6, "temp_category": "Normal"}
+{"city": "Toronto", "temperature_c": 3.1, "wind_speed_kmh": 17.5, "temp_category": "Cold"}
+{"city": "Cape Town", "temperature_c": 20.6, "wind_speed_kmh": 20.7, "temp_category": "Normal"}
+{"city": "Sao Paulo", "temperature_c": 31.4, "wind_speed_kmh": 3.4, "temp_category": "Normal"}
+{"city": "Riyadh", "temperature_c": 19.8, "wind_speed_kmh": 9.6, "temp_category": "Normal"}
+{"city": "Reykjavik", "temperature_c": 3.0, "wind_speed_kmh": 40.3, "temp_category": "Cold"}
